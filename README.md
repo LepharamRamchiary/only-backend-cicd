@@ -18,7 +18,7 @@ This repository demonstrates a **CI/CD pipeline** for deploying a Node.js (or an
 - **GitHub Actions** – CI/CD automation
 - **AWS EC2 (Ubuntu)** – Hosting environment
 - **PM2** – Node.js process manager
-- **NGINX (optional)** – Reverse proxy for production
+- **NGINX** – Reverse proxy for production
 
 ---
 
